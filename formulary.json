@@ -1,0 +1,38 @@
+{
+  "drugs": {
+    "amoxicillin": {
+      "rxnorm": "723",
+      "therapeutic_class": "penicillin",
+      "adult_mg_min": 250,
+      "adult_mg_max": 1000,
+      "unit": "mg",
+      "pediatric_mg_per_kg": { "min": 20, "max": 40 }
+    },
+    "paracetamol": {
+      "rxnorm": "161",
+      "therapeutic_class": "analgesic",
+      "adult_mg_min": 325,
+      "adult_mg_max": 1000,
+      "unit": "mg",
+      "pediatric_mg_per_kg": { "min": 10, "max": 15 }
+    },
+    "ibuprofen": {
+      "rxnorm": "5640",
+      "therapeutic_class": "nsaid",
+      "adult_mg_min": 200,
+      "adult_mg_max": 800,
+      "unit": "mg"
+    },
+    "warfarin": {
+      "rxnorm": "11289",
+      "therapeutic_class": "anticoagulant",
+      "adult_mg_min": 2,
+      "adult_mg_max": 10,
+      "unit": "mg"
+    }
+  },
+  "interactions": {
+    "paracetamol|warfarin": "Paracetamol may potentiate warfarin effect; monitor INR.",
+    "amoxicillin|warfarin": "May increase INR variability—monitor INR if combined."
+  }
+}
